@@ -1,0 +1,11 @@
+node_modules/
+client/dist/
+server/data/
+*.log
+.DS_Store
+venv/
+.venv/
+__pycache__/
+node_modules/
+.env
+*.log
